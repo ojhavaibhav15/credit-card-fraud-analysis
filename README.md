@@ -38,7 +38,7 @@ Credit card transaction records sourced from [Kaggle](https://www.kaggle.com/).
 
 ## SQL Analysis
 
-The queries are in [credit_card_fraud_analysis.sql]("C:\Users\pandi\OneDrive\Desktop\credit _card _fraud _analysis.sql").
+The queries are in ("C:\Users\pandi\OneDrive\Desktop\credit _card _fraud _analysis.sql").
 
 | Area | What the queries answer |
 |---|---|
