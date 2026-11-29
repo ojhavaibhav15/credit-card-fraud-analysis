@@ -4,8 +4,7 @@ An end-to-end data analysis project that explores fraud patterns in credit card 
 
 ## Dashboard
 
-![Fraud Detection Analytics dashboard](<img width="766" height="459" alt="Screenshot 2026-11-26 133453" src="https://github.com/user-attachments/assets/33131062-92cf-4488-b073-88d21a0940c3" />
-)
+![Fraud Detection Analytics dashboard]("C:\Users\pandi\OneDrive\Pictures\Screenshots\Screenshot 2026-11-26 133453.png")
 
 ## Objective
 
@@ -38,7 +37,7 @@ Credit card transaction records sourced from [Kaggle](https://www.kaggle.com/).
 
 ## SQL Analysis
 
-The queries are in [credit_card_fraud_analysis.sql](credit_card_fraud_analysis.sql).
+The queries are in [credit_card_fraud_analysis.sql]("C:\Users\pandi\OneDrive\Desktop\credit _card _fraud _analysis.sql").
 
 | Area | What the queries answer |
 |---|---|
@@ -101,7 +100,7 @@ Values marked with `~` are approximate readings from the dashboard charts.
 4. Do not use age, gender or location alone to judge fraud risk.
 5. Validate proposed monitoring rules on additional data before operational use.
 
-See [business_insights.md](business_insights.md) for the analysis framework and detailed recommendations.
+See [business_insights.md]() for the analysis framework and detailed recommendations.
 
 ## How to Use
 
