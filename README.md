@@ -4,7 +4,8 @@ An end-to-end data analysis project that explores fraud patterns in credit card 
 
 ## Dashboard
 
-![Fraud Detection Analytics dashboard]("C:\Users\pandi\OneDrive\Pictures\Screenshots\Screenshot 2026-11-26 133453.png")
+![Fraud Detection Analytics dashboard](<img width="766" height="459" alt="Screenshot 2026-11-26 133453" src="https://github.com/user-attachments/assets/6f54af8b-8ff5-4ed0-bfa4-8dba34ee4f36" />
+)
 
 ## Objective
 
